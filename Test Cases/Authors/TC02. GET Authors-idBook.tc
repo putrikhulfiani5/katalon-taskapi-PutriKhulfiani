@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02. GET Authors-idBook</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bc860ea3-7c22-4cb4-90bb-667015c7c5f6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2c45caa6-4b25-49de-9781-4f1ccf2d59dd</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'1'</defaultValue>
+      <description></description>
+      <id>2c45caa6-4b25-49de-9781-4f1ccf2d59dd</id>
+      <masked>false</masked>
+      <name>idBook</name>
+   </variable>
+</TestCaseEntity>

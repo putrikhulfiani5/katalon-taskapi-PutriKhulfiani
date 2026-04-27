@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03. GET Authors-id</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ef1ffde1-66ce-4e6f-a7a1-56d41bc9405b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ccbf2ca7-d6ce-4b64-84fb-1aa72f2376dc</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'200'</defaultValue>
+      <description></description>
+      <id>ccbf2ca7-d6ce-4b64-84fb-1aa72f2376dc</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+</TestCaseEntity>

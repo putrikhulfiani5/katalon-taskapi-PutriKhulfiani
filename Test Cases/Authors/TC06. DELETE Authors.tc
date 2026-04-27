@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC06. DELETE Authors</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eab9fe6a-013c-4c3c-83eb-84c8290763d3</testCaseGuid>
+</TestCaseEntity>
