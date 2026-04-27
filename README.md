@@ -53,6 +53,7 @@ Memastikan API dapat mengambil seluruh data authors
 
 ### TC02 - GET Authors by idBook
 - **Request:** /api/v1/Authors/authors/books/${idBook}
+- **Parameters:** idBook
 - **Response:**
 ```json
 [
@@ -79,6 +80,7 @@ Memastikan API dapat mengambil data berdasarkan idBook
 
 ### TC03 - GET Authors by ID
 - **Request:** /api/v1/Authors/${id}
+- **Parameters:** id
 - **Response:** 
 ```json
 {
